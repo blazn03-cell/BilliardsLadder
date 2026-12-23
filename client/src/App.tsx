@@ -28,6 +28,7 @@ import AdminDashboard from "@/pages/AdminDashboard";
 import OperatorSettings from "@/pages/OperatorSettings";
 import TournamentBrackets from "@/pages/TournamentBrackets";
 import SpecialGames from "@/pages/SpecialGames";
+import { actionPayUrl } from "@/lib/actionpay";
 import Checkout from "@/pages/checkout";
 import Terms from "@/pages/Terms";
 import Privacy from "@/pages/Privacy";
@@ -483,6 +484,7 @@ function App() {
         <footer className="relative z-10 bg-black/80 border-t border-neon-green/20 py-8 mt-16">
           <div className="container mx-auto px-4">
             <div className="flex flex-wrap justify-center items-center space-x-6 text-sm text-gray-400">
+              <a href={actionPayUrl("USDC")} target="_blank" rel="noopener noreferrer" className="font-semibold text-neon-green hover:text-white">ActionPay · Test checkout</a>
               <a href="/terms" className="hover:text-neon-green transition-colors">Terms of Service</a>
               <a href="/privacy" className="hover:text-neon-green transition-colors">Privacy Policy</a>
               <a href="/refund" className="hover:text-neon-green transition-colors">Refund Policy</a>
